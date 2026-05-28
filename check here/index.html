@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZarsHub Maintenance</title>
+  <link rel="icon" href="icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-z">Z</span><span class="logo-rest">arsHub</span>
+    </div>
+    <p class="tagline">Official maintenance portal</p>
+  </header>
+
+  <section class="add-section">
+    <div class="form-card">
+      <h2 class="form-title">// Maintenance Mode</h2>
+      <p class="server-note">This page is currently under maintenance. Approved links will appear once the hub is restored.</p>
+      <div class="server-note" style="margin-top: 12px; color: var(--text);">
+        <p>Use <code>links.js</code> to define the official list of links for the website.</p>
+        <p>Refresh this page after updates are made.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="grid" id="linkGrid">
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">⚙</div>
+      <p>Maintenance is active. The hub is temporarily paused.</p>
+    </div>
+  </main>
+</body>
+</html>
